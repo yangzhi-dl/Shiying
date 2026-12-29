@@ -1,0 +1,30 @@
+<Border xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Margin="16,0" Padding="2,14" BorderBrush="#EAF0F7" BorderThickness="0,0,0,1" Background="White">
+ <Grid>
+  <Grid.ColumnDefinitions><ColumnDefinition Width="119"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+  <Grid Height="73" Width="119" VerticalAlignment="Center">
+   <Border Name="Poster" Background="#E9EFFF" CornerRadius="9"/>
+   <Path Name="Triangle" Fill="#90ABEF" Data="M 0,1 Q 0,-2 3,0 L 17,9 Q 20,10 17,12 L 3,21 Q 0,23 0,20 Z" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+   <Border CornerRadius="4" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,5,5" Padding="5,1" Background="#BD17213B">
+    <TextBlock Name="Duration" FontFamily="Segoe UI" FontSize="11" Foreground="White" Text="--:--"/>
+   </Border>
+  </Grid>
+  <Grid Grid.Column="1" Margin="15,0,6,0" VerticalAlignment="Center">
+   <Grid.RowDefinitions><RowDefinition Height="23"/><RowDefinition Height="23"/><RowDefinition Height="23"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <TextBlock Name="VideoTitle" TextTrimming="CharacterEllipsis" FontWeight="DemiBold" FontSize="14" VerticalAlignment="Center"/>
+   <Grid Grid.Row="1">
+    <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+    <TextBlock Name="Site" Text="YouTube" Foreground="#CB465D" FontSize="12" FontWeight="DemiBold" VerticalAlignment="Center"/>
+    <TextBlock Name="Meta" Grid.Column="1" Margin="8,0,0,0" Foreground="#697A94" FontSize="12" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+   </Grid>
+   <TextBlock Name="State" Grid.Row="2" FontSize="12" Foreground="#305BDA" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+   <Grid Grid.Row="3" Name="Track" Visibility="Collapsed" Margin="0,4,0,3" Height="5">
+    <Border Background="#E7EEFB" CornerRadius="3"/>
+    <Border Name="Fill" HorizontalAlignment="Left" Background="#3766EA" CornerRadius="3" Width="0"/>
+   </Grid>
+  </Grid>
+  <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+   <Button Name="Act" Style="{DynamicResource Btn}" Width="32" Height="32" Foreground="#315EE8" Padding="0" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" FontSize="15" Visibility="Collapsed"/>
+   <Button Name="Remove" Style="{DynamicResource Btn}" Width="30" Height="32" Padding="0" ToolTip="移除任务，保留本地文件" Foreground="#7B88A1" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" FontSize="12" Content="&#xE711;"/>
+  </StackPanel>
+ </Grid>
+</Border>
