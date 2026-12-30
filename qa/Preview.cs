@@ -8,7 +8,7 @@ using System.Windows.Controls;
 using System.Linq;
 using System.Text;
 using System.Collections.Generic;
-namespace StudyDrop {
+namespace Shiying {
 internal partial class Shell {
     static byte[] Render(FrameworkElement root,int width,int height,double scale=1){
         var dimensions=new Size(width,height);root.Measure(dimensions);

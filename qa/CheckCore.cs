@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Threading;
-using StudyDrop;
+using Shiying;
 class CheckCore{
  static void Assert(bool x,string msg){if(!x)throw new Exception("FAIL "+msg);Console.WriteLine("PASS "+msg);}
  static int Main(string[] args){
@@ -17,6 +17,13 @@ class CheckCore{
    var inspect=Engine.BaseArgs();inspect.AddRange(new[]{"--dump-single-json","--skip-download","--load-info-json","-"});
    input=Tools.Run(Tools.Yt,inspect,input,CancellationToken.None,null,45);
    var clip=Clip.Parse(input);var opts=new Options{Folder=Path.GetFullPath(args[1]),Dual=true};
+   string cacheTest=Path.Combine(opts.Folder,"cache-test");
+   string current=Path.Combine(cacheTest,".Shiying"),old=Path.Combine(cacheTest,".StudyDrop");
+   Directory.CreateDirectory(Path.Combine(old,"paused"));
+   Assert(Engine.StageRoot(cacheTest,"new")==current,"new downloads use Shiying");
+   Assert(Engine.StageRoot(cacheTest,"paused")==old,"resume a v1.0.0 download");
+   Directory.CreateDirectory(Path.Combine(current,"paused"));
+   Assert(Engine.StageRoot(cacheTest,"paused")==current,"prefer the current partial download");
    Assert(clip.Title.Contains("英语听力"),"UTF-8 stdout + reusing inspected JSON");
    var vertical=Clip.Parse(input.Replace("\"height\": 1080","\"height\": 1920").Replace("\"width\": 1920","\"width\": 1080"));
    Assert(vertical.Pick(opts).Height==1080,"portrait short edge");

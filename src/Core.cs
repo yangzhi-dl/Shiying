@@ -12,7 +12,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Runtime.InteropServices;
 
-namespace StudyDrop {
+namespace Shiying {
 using Map = Dictionary<string,object>;
 
 internal static class Txt {

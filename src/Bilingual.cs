@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text.RegularExpressions;
 using System.Collections.Generic;
 
-namespace StudyDrop {
+namespace Shiying {
 // The two source tracks stay intact. The combined file uses their actual time ranges.
 internal static class Bilingual {
     sealed class Cue {

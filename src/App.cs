@@ -17,12 +17,12 @@ using System.Net;
 using Forms = System.Windows.Forms;
 using System.Runtime.InteropServices;
 
-[assembly:AssemblyTitle("拾影 StudyDrop")]
-[assembly:AssemblyProduct("StudyDrop")]
+[assembly:AssemblyTitle("拾影")]
+[assembly:AssemblyProduct("Shiying")]
 [assembly:AssemblyDescription("本地视频下载与双语字幕工具")]
-[assembly:AssemblyVersion("1.0.0.0")]
+[assembly:AssemblyVersion("1.0.1.0")]
 
-namespace StudyDrop {
+namespace Shiying {
 internal enum Phase { Pending,Probing,Ready,Fetching,Failed,Done,Partial,Paused }
 internal class Entry {
     public string Url,Site,Raw,Error;

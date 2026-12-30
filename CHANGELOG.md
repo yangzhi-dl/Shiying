@@ -1,5 +1,11 @@
 # 更新日志
 
+## v1.0.1（尚未发布）
+
+- 窗口标题和页面左上角只显示「拾影」。
+- Windows 主程序和压缩包统一命名为 `Shiying.exe` 和 `Shiying-Windows-x64.zip`，同步更新首次配置提示、使用说明和校验清单。
+- 新任务使用 `.Shiying` 临时目录，旧版本未完成的任务仍可尝试续传。
+
 ## [v1.0.0](https://github.com/yangzhi-dl/Shiying/releases/tag/v1.0.0) · 2026-12-29
 
 首个公开版本，面向 Windows 上的听力练习与视频收藏。

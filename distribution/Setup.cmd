@@ -8,7 +8,7 @@ set "WG=%LOCALAPPDATA%\Microsoft\WindowsApps\winget.exe"
 if not exist "%WG%" for %%W in (winget.exe) do set "WG=%%~$PATH:W"
 set "ROOT=%USERPROFILE%\AppData\Local\Microsoft\WinGet"
 echo.
-echo   拾影 StudyDrop   /   首次配置
+echo   拾影   /   首次配置
 echo   检查本机下载组件，不读取账号信息。
 echo.
 call :scan
@@ -37,7 +37,7 @@ exit /b 2
 
 :ready
 echo.
-echo   组件已就绪。关闭此窗口，双击 StudyDrop.exe 开始使用。
+echo   组件已就绪。关闭此窗口，双击 Shiying.exe 开始使用。
 if "%CHECKONLY%"=="0" pause
 exit /b 0
 

@@ -4,8 +4,8 @@
 
 ## 1. 核对版本与测试
 
-1. 在 `src/App.cs` 更新 `AssemblyVersion`，末位保留为 0。例如 `1.1.0.0` 对应 `v1.1.0`。
-2. 检查 `distribution/使用说明.txt` 中的版本和操作步骤，更新 [更新日志](../CHANGELOG.md) 与 [README](../README.md) 的下载表。新版本增加一行，保留以前的固定链接。
+1. 同步更新 `src/App.cs` 中的 `AssemblyVersion` 和 `src/app.manifest` 中的 `assemblyIdentity` 版本，末位保留为 0。例如 `1.1.0.0` 对应 `v1.1.0`。
+2. 检查 `distribution/使用说明.txt` 中的版本和操作步骤，更新 [更新日志](../CHANGELOG.md) 与 [README](../README.md) 的下载表。为新版本添加一行，保留以前的固定链接。`v1.0.1` 起统一使用下方的附件名，`v1.0.0` 保留原始附件。
 3. 按 README 运行本地测试。检查截图、测试数据和配置，避免提交本地用户名、Cookie、个人链接或编译产物。
 
 ## 2. 在 Windows 上打包
@@ -28,8 +28,8 @@ Get-Content ".\dist\$tag\SHA256SUMS.txt"
 
 | 附件 | 内容 |
 | --- | --- |
-| `StudyDrop.exe` | Windows 主程序 |
-| `StudyDrop-Windows-x64.zip` | 主程序、Setup.cmd、使用说明和 MIT 许可证 |
+| `Shiying.exe` | Windows 主程序 |
+| `Shiying-Windows-x64.zip` | 主程序、Setup.cmd、使用说明和 MIT 许可证 |
 | `SHA256SUMS.txt` | 上述两个文件的 SHA-256 |
 
-4. 只将正式稳定版标为 Latest。发布后从 README 的固定版本和最新版入口下载，核对校验清单。若已发布的内容有误，请递增修订号并发布新版本。
+4. 只将正式稳定版标为 Latest。发布后将 README 和更新日志中的待发布条目改为对应的版本链接，从固定版本和最新版入口下载并核对校验清单。若已发布的内容有误，请递增修订号并发布新版本。

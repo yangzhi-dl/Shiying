@@ -14,7 +14,7 @@ using System.Net;
 using System.Windows.Media.Imaging;
 using System.Windows.Media;
 
-namespace StudyDrop {
+namespace Shiying {
 using Map = Dictionary<string,object>;
 
 internal static class Tools {
@@ -196,6 +196,12 @@ internal class Engine {
         return (speed>0?Txt.Size(speed)+"/s  ":"")+(eta>0?"剩余 "+Txt.Time(eta):"");
     }
     static double Num(string s){double n;return double.TryParse(s,NumberStyles.Float,CultureInfo.InvariantCulture,out n)&&!double.IsNaN(n)&&!double.IsInfinity(n)?n:0;}
+    internal static string StageRoot(string folder,string job){
+        string current=Path.Combine(folder,".Shiying");
+        // Resume an unfinished v1.0.0 job without moving any user files.
+        string legacy=Path.Combine(folder,".StudyDrop");
+        return !Directory.Exists(Path.Combine(current,job))&&Directory.Exists(Path.Combine(legacy,job))?legacy:current;
+    }
     public static Result Fetch(string json,Clip clip,Options o,CancellationToken ct,Action<double,string> progress){
         var pick=clip.Pick(o);if(pick.Problem!=null)throw new Exception(pick.Problem);
         bool music=o.Format=="MP3";
@@ -208,8 +214,9 @@ internal class Engine {
         string name=Txt.Safe(clip.Title,max)+suffix;
         string finalBase=Path.Combine(o.Folder,name);
         string final=finalBase+"."+ext;
-        string stageRoot=Path.Combine(o.Folder,".StudyDrop");
-        string temp=Path.Combine(stageRoot,key+"_"+q+"_"+ext);
+        string job=key+"_"+q+"_"+ext;
+        string stageRoot=StageRoot(o.Folder,job);
+        string temp=Path.Combine(stageRoot,job);
         Directory.CreateDirectory(temp);
         string media=Path.Combine(temp,"media."+ext);
         var result=new Result{Path=final};

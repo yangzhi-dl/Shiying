@@ -2,22 +2,22 @@
 
 把公开视频和中英文字幕保存到本机，方便离线听力练习、跟读和复习。拾影是一款 Windows 桌面工具，可以一次粘贴多个 YouTube、哔哩哔哩和抖音的单条视频链接。
 
-**[首次使用 · 下载 Windows x64 压缩包](https://github.com/yangzhi-dl/Shiying/releases/latest/download/StudyDrop-Windows-x64.zip)**　·　[只下载 EXE](https://github.com/yangzhi-dl/Shiying/releases/latest/download/StudyDrop.exe)　·　[所有版本](https://github.com/yangzhi-dl/Shiying/releases)　·　[更新日志](CHANGELOG.md)
+**[下载 Windows 版](https://github.com/yangzhi-dl/Shiying/releases/latest)**　·　[所有版本](https://github.com/yangzhi-dl/Shiying/releases)　·　[更新日志](CHANGELOG.md)
 
-![拾影主界面，左侧可粘贴链接和查看下载队列，右侧可选择画质、字幕和保存位置](docs/studydrop.png)
+![拾影主界面，左侧可粘贴链接和查看下载队列，右侧可选择画质、字幕和保存位置](docs/shiying.png)
 
 ## 第一次使用
 
-项目已更名为 Shiying。首版 `v1.0.0` 的程序和压缩包仍沿用 `StudyDrop` 文件名。
+在最新版发布页的 **Assets** 中选择 Windows x64 压缩包。下文使用 `v1.0.1` 起的文件名，下载 `v1.0.0` 请使用[按版本下载](#按版本下载)中的对应链接。
 
 推荐 Windows 10 / 11 x64 和 .NET Framework 4.8。日常使用无需安装 Python 或 Visual Studio，也无需申请 API 密钥。
 
-1. 下载并解压 **StudyDrop-Windows-x64.zip**。包内有主程序、首次配置脚本、使用说明和许可证。GitHub 自动提供的 `Source code` 压缩包供开发者使用。
+1. 下载并解压 **Shiying-Windows-x64.zip**。包内有主程序、首次配置脚本、使用说明和许可证。GitHub 自动提供的 `Source code` 压缩包供开发者使用。
 2. 双击 **Setup.cmd**，用普通用户权限运行。它会检查 yt-dlp、FFmpeg、FFprobe 和 Deno，缺少组件时按 `Y` 才会通过 WinGet 安装。首次安装需要联网。
-3. 双击 **StudyDrop.exe**，每行粘贴一个链接或含网址的分享文本。按 `Ctrl + Enter` 预览，或直接点「开始下载」。
+3. 双击 **Shiying.exe**，每行粘贴一个链接或含网址的分享文本。按 `Ctrl + Enter` 预览，或直接点「开始下载」。
 4. 默认保存到当前用户桌面的 **英语资料** 文件夹。点右下角「打开文件夹」查看结果，也可在下载前更改位置。
 
-如果电脑已配置好这些组件，直接下载单独的 **StudyDrop.exe** 即可。发行文件不内置第三方下载引擎。
+如果电脑已配置好这些组件，直接下载单独的 **Shiying.exe** 即可。发行文件不内置第三方下载引擎。
 
 ## 用视频练习英语
 
@@ -34,19 +34,19 @@
 
 - **画质**按短边匹配，适用于横屏和竖屏。只接受 1080p 时，请取消「缺少所选画质时自动降档」。
 - **格式**还可选 WebM 和 MP3。WebM 可能需要转码，MP3 以 192 kbps 输出。
-- **队列**依次处理单条视频，支持暂停、继续和重试。退出后队列不保留。重新添加相同链接并使用相同的格式、画质和目录可尝试续传，请保留下载目录中的 `.StudyDrop` 临时文件夹。
+- **队列**依次处理单条视频，支持暂停、继续和重试。退出后队列不保留。重新添加相同链接并使用相同的格式、画质和目录可尝试续传。新任务使用下载目录中的 `.Shiying` 临时文件夹。续传旧版本的任务时，请保留原有临时文件。
 
 ## 按版本下载
 
 | 版本 | 首次使用 | 已有组件 | 校验 |
 | --- | --- | --- | --- |
-| [最新稳定版](https://github.com/yangzhi-dl/Shiying/releases/latest) | [Windows x64 ZIP](https://github.com/yangzhi-dl/Shiying/releases/latest/download/StudyDrop-Windows-x64.zip) | [StudyDrop.exe](https://github.com/yangzhi-dl/Shiying/releases/latest/download/StudyDrop.exe) | [SHA-256](https://github.com/yangzhi-dl/Shiying/releases/latest/download/SHA256SUMS.txt) |
-| [v1.0.0](https://github.com/yangzhi-dl/Shiying/releases/tag/v1.0.0) | [Windows x64 ZIP](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/StudyDrop-Windows-x64.zip) | [StudyDrop.exe](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/StudyDrop.exe) | [SHA-256](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/SHA256SUMS.txt) |
+| v1.0.1（尚未发布） | `Shiying-Windows-x64.zip` | `Shiying.exe` | `SHA256SUMS.txt` |
+| [v1.0.0](https://github.com/yangzhi-dl/Shiying/releases/tag/v1.0.0) | [Windows x64 ZIP](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/StudyDrop-Windows-x64.zip) | [独立 EXE](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/StudyDrop.exe) | [SHA-256](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/SHA256SUMS.txt) |
 
 需要保留某个版本时，选带版本号的链接。校验下载文件时，在下载目录打开 PowerShell，将以下命令的结果与同版本的 `SHA256SUMS.txt` 对照。
 
 ```powershell
-Get-FileHash .\StudyDrop-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Shiying-Windows-x64.zip -Algorithm SHA256
 ```
 
 ## 常见问题
@@ -71,7 +71,7 @@ winget upgrade --source winget --id yt-dlp.yt-dlp --exact
 
 ## 从源码构建
 
-在 Windows x64 上双击仓库根目录的 `build.cmd`，或在 PowerShell 运行 `.\build.ps1`，生成根目录下的 `StudyDrop.exe`。项目使用 C#、WPF 和 .NET Framework，自带构建脚本。
+在 Windows x64 上双击仓库根目录的 `build.cmd`，或在 PowerShell 运行 `.\build.ps1`，生成根目录下的 `Shiying.exe`。项目使用 C#、WPF 和 .NET Framework，自带构建脚本。
 
 开发测试还需要 Python 3.8+ 和上述下载组件。以下命令使用本机生成的视频及字幕样本，最后两步需要图形桌面。
 
@@ -83,7 +83,7 @@ python -X utf8 .\qa\mock.py
 python -X utf8 .\qa\mock.py gui
 ```
 
-发布前运行 `.\package.ps1 -ExpectedTag v1.0.0`，脚本会核对程序集版本，并将 EXE、ZIP 和 SHA-256 清单放入 `dist\v1.0.0\`。其他版本请替换标签。详见[发布步骤](docs/RELEASING.md)。
+发布前运行 `.\package.ps1 -ExpectedTag v1.0.1`，脚本会核对程序集版本，并将 EXE、ZIP 和 SHA-256 清单放入 `dist\v1.0.1\`。其他版本请替换标签。详见[发布步骤](docs/RELEASING.md)。
 
 ## 许可与致谢
 

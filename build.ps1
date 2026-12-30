@@ -18,7 +18,7 @@ if($Mode -eq 'test'){
         $opts+='/target:exe','/define:PREVIEW','/out:qa\preview.exe'
         $code+='qa\Preview.cs'
     }else{
-        $opts+='/target:winexe','/out:StudyDrop.exe'
+        $opts+='/target:winexe','/out:Shiying.exe'
     }
 }
 & "$fw\csc.exe" @opts @code

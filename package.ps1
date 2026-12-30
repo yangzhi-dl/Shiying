@@ -2,7 +2,9 @@
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
 & (Join-Path $PSScriptRoot 'build.ps1') -Mode release
-$exe = Join-Path $PSScriptRoot 'StudyDrop.exe'
+$exeName = 'Shiying.exe'
+$zipName = 'Shiying-Windows-x64.zip'
+$exe = Join-Path $PSScriptRoot $exeName
 $version = [System.Reflection.AssemblyName]::GetAssemblyName($exe).Version
 $tag = 'v' + $version.ToString(3)
 if ($ExpectedTag -and $ExpectedTag -cne $tag) {
@@ -10,9 +12,9 @@ if ($ExpectedTag -and $ExpectedTag -cne $tag) {
 }
 $outDir = Join-Path $PSScriptRoot "dist\$tag"
 [void][IO.Directory]::CreateDirectory($outDir)
-Copy-Item -LiteralPath $exe -Destination (Join-Path $outDir 'StudyDrop.exe') -Force
-$files = @('StudyDrop.exe','distribution\Setup.cmd','distribution\使用说明.txt','LICENSE')
-$target = Join-Path $outDir 'StudyDrop-Windows-x64.zip'
+Copy-Item -LiteralPath $exe -Destination (Join-Path $outDir $exeName) -Force
+$files = @($exeName,'distribution\Setup.cmd','distribution\使用说明.txt','LICENSE')
+$target = Join-Path $outDir $zipName
 $temp = Join-Path $outDir ([Guid]::NewGuid().ToString('N')+'.zip')
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -27,7 +29,7 @@ try {
 }
 Copy-Item -LiteralPath $temp -Destination $target -Force
 [IO.File]::Delete($temp)
-$sums = foreach($name in 'StudyDrop.exe','StudyDrop-Windows-x64.zip') {
+$sums = foreach($name in $exeName,$zipName) {
     $hash=(Get-FileHash -LiteralPath (Join-Path $outDir $name) -Algorithm SHA256).Hash.ToLowerInvariant()
     "$hash  $name"
 }

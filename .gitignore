@@ -19,6 +19,7 @@ cookies*.txt
 *.mp3
 *.srt
 *.webm
+.Shiying/
 .StudyDrop/
 Thumbs.db
 Desktop.ini
