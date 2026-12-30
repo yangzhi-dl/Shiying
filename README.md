@@ -2,13 +2,13 @@
 
 把公开视频和中英文字幕保存到本机，方便离线听力练习、跟读和复习。拾影是一款 Windows 桌面工具，可以一次粘贴多个 YouTube、哔哩哔哩和抖音的单条视频链接。
 
-**[下载 Windows 版](https://github.com/yangzhi-dl/Shiying/releases/latest)**　·　[所有版本](https://github.com/yangzhi-dl/Shiying/releases)　·　[更新日志](CHANGELOG.md)
+**[首次使用 · 下载 Windows x64 压缩包](https://github.com/yangzhi-dl/Shiying/releases/latest/download/Shiying-Windows-x64.zip)**　·　[只下载 EXE](https://github.com/yangzhi-dl/Shiying/releases/latest/download/Shiying.exe)　·　[最新版本说明](https://github.com/yangzhi-dl/Shiying/releases/latest)　·　[所有版本](https://github.com/yangzhi-dl/Shiying/releases)　·　[更新日志](CHANGELOG.md)
 
 ![拾影主界面，左侧可粘贴链接和查看下载队列，右侧可选择画质、字幕和保存位置](docs/shiying.png)
 
 ## 第一次使用
 
-在最新版发布页的 **Assets** 中选择 Windows x64 压缩包。下文使用 `v1.0.1` 起的文件名，下载 `v1.0.0` 请使用[按版本下载](#按版本下载)中的对应链接。
+从 `v1.0.1` 开始，Windows 主程序和压缩包统一使用 Shiying 命名。旧版下载链接见[按版本下载](#按版本下载)。
 
 推荐 Windows 10 / 11 x64 和 .NET Framework 4.8。日常使用无需安装 Python 或 Visual Studio，也无需申请 API 密钥。
 
@@ -40,7 +40,7 @@
 
 | 版本 | 首次使用 | 已有组件 | 校验 |
 | --- | --- | --- | --- |
-| v1.0.1（尚未发布） | `Shiying-Windows-x64.zip` | `Shiying.exe` | `SHA256SUMS.txt` |
+| [v1.0.1](https://github.com/yangzhi-dl/Shiying/releases/tag/v1.0.1) | [Windows x64 ZIP](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.1/Shiying-Windows-x64.zip) | [Shiying.exe](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.1/Shiying.exe) | [SHA-256](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.1/SHA256SUMS.txt) |
 | [v1.0.0](https://github.com/yangzhi-dl/Shiying/releases/tag/v1.0.0) | [Windows x64 ZIP](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/StudyDrop-Windows-x64.zip) | [独立 EXE](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/StudyDrop.exe) | [SHA-256](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/SHA256SUMS.txt) |
 
 需要保留某个版本时，选带版本号的链接。校验下载文件时，在下载目录打开 PowerShell，将以下命令的结果与同版本的 `SHA256SUMS.txt` 对照。

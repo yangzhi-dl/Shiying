@@ -1,6 +1,6 @@
 # 更新日志
 
-## v1.0.1（尚未发布）
+## [v1.0.1](https://github.com/yangzhi-dl/Shiying/releases/tag/v1.0.1) · 2026-12-30
 
 - 窗口标题和页面左上角只显示「拾影」。
 - Windows 主程序和压缩包统一命名为 `Shiying.exe` 和 `Shiying-Windows-x64.zip`，同步更新首次配置提示、使用说明和校验清单。
