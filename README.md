@@ -1,12 +1,14 @@
-# 拾影 StudyDrop
+# 拾影 Shiying
 
 把公开视频和中英文字幕保存到本机，方便离线听力练习、跟读和复习。拾影是一款 Windows 桌面工具，可以一次粘贴多个 YouTube、哔哩哔哩和抖音的单条视频链接。
 
-**[首次使用 · 下载 Windows x64 压缩包](https://github.com/yangzhi-dl/StudyDrop/releases/latest/download/StudyDrop-Windows-x64.zip)**　·　[只下载 EXE](https://github.com/yangzhi-dl/StudyDrop/releases/latest/download/StudyDrop.exe)　·　[所有版本](https://github.com/yangzhi-dl/StudyDrop/releases)　·　[更新日志](CHANGELOG.md)
+**[首次使用 · 下载 Windows x64 压缩包](https://github.com/yangzhi-dl/Shiying/releases/latest/download/StudyDrop-Windows-x64.zip)**　·　[只下载 EXE](https://github.com/yangzhi-dl/Shiying/releases/latest/download/StudyDrop.exe)　·　[所有版本](https://github.com/yangzhi-dl/Shiying/releases)　·　[更新日志](CHANGELOG.md)
 
 ![拾影主界面，左侧可粘贴链接和查看下载队列，右侧可选择画质、字幕和保存位置](docs/studydrop.png)
 
 ## 第一次使用
+
+项目已更名为 Shiying。首版 `v1.0.0` 的程序和压缩包仍沿用 `StudyDrop` 文件名。
 
 推荐 Windows 10 / 11 x64 和 .NET Framework 4.8。日常使用无需安装 Python 或 Visual Studio，也无需申请 API 密钥。
 
@@ -38,8 +40,8 @@
 
 | 版本 | 首次使用 | 已有组件 | 校验 |
 | --- | --- | --- | --- |
-| [最新稳定版](https://github.com/yangzhi-dl/StudyDrop/releases/latest) | [Windows x64 ZIP](https://github.com/yangzhi-dl/StudyDrop/releases/latest/download/StudyDrop-Windows-x64.zip) | [StudyDrop.exe](https://github.com/yangzhi-dl/StudyDrop/releases/latest/download/StudyDrop.exe) | [SHA-256](https://github.com/yangzhi-dl/StudyDrop/releases/latest/download/SHA256SUMS.txt) |
-| [v1.0.0](https://github.com/yangzhi-dl/StudyDrop/releases/tag/v1.0.0) | [Windows x64 ZIP](https://github.com/yangzhi-dl/StudyDrop/releases/download/v1.0.0/StudyDrop-Windows-x64.zip) | [StudyDrop.exe](https://github.com/yangzhi-dl/StudyDrop/releases/download/v1.0.0/StudyDrop.exe) | [SHA-256](https://github.com/yangzhi-dl/StudyDrop/releases/download/v1.0.0/SHA256SUMS.txt) |
+| [最新稳定版](https://github.com/yangzhi-dl/Shiying/releases/latest) | [Windows x64 ZIP](https://github.com/yangzhi-dl/Shiying/releases/latest/download/StudyDrop-Windows-x64.zip) | [StudyDrop.exe](https://github.com/yangzhi-dl/Shiying/releases/latest/download/StudyDrop.exe) | [SHA-256](https://github.com/yangzhi-dl/Shiying/releases/latest/download/SHA256SUMS.txt) |
+| [v1.0.0](https://github.com/yangzhi-dl/Shiying/releases/tag/v1.0.0) | [Windows x64 ZIP](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/StudyDrop-Windows-x64.zip) | [StudyDrop.exe](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/StudyDrop.exe) | [SHA-256](https://github.com/yangzhi-dl/Shiying/releases/download/v1.0.0/SHA256SUMS.txt) |
 
 需要保留某个版本时，选带版本号的链接。校验下载文件时，在下载目录打开 PowerShell，将以下命令的结果与同版本的 `SHA256SUMS.txt` 对照。
 
@@ -87,4 +89,4 @@ python -X utf8 .\qa\mock.py gui
 
 拾影源码使用 [MIT 许可证](LICENSE)。感谢 [yt-dlp](https://github.com/yt-dlp/yt-dlp)、[FFmpeg](https://ffmpeg.org/) 和 [Deno](https://deno.com/)。这些独立安装的组件遵循各自的许可证。
 
-[使用说明](distribution/使用说明.txt)　·　[反馈问题](https://github.com/yangzhi-dl/StudyDrop/issues)
+[使用说明](distribution/使用说明.txt)　·　[反馈问题](https://github.com/yangzhi-dl/Shiying/issues)

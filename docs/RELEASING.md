@@ -23,7 +23,7 @@ Get-Content ".\dist\$tag\SHA256SUMS.txt"
 ## 3. 发布到 GitHub
 
 1. 提交并推送已测试的源码，确认 GitHub 上的目标提交与本地一致。
-2. 打开 [新建 Release](https://github.com/yangzhi-dl/StudyDrop/releases/new)，为目标提交创建对应标签。若标签已存在，先确认它指向目标提交。不要移动已发布的标签。
+2. 打开 [新建 Release](https://github.com/yangzhi-dl/Shiying/releases/new)，为目标提交创建对应标签。若标签已存在，先确认它指向目标提交。不要移动已发布的标签。
 3. 填写版本标题、变更和已知限制。上传同一版本目录里的三个文件。
 
 | 附件 | 内容 |

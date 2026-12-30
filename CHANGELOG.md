@@ -1,6 +1,6 @@
 # 更新日志
 
-## [v1.0.0](https://github.com/yangzhi-dl/StudyDrop/releases/tag/v1.0.0) · 2026-12-29
+## [v1.0.0](https://github.com/yangzhi-dl/Shiying/releases/tag/v1.0.0) · 2026-12-29
 
 首个公开版本，面向 Windows 上的听力练习与视频收藏。
 
